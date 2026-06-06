@@ -90,7 +90,7 @@ supervised fine-tuning on the chat-formatted (message → JSON) pairs.
 | `gemma4-e2b` | Gemma-4-E2B-it | Google | Gemma 4, ~2B-effective (audio+vision+text multimodal) |
 | `phi3.5-mini` | Phi-3.5-mini-instruct | Microsoft | 3.8B |
 
-> Gemma 4 (released June 2026) needed a few accommodations documented in the code:
+> Gemma 4 (released April 2026) needed a few accommodations documented in the code:
 > `hf_xet` for weight download, transformers 5.x for the `gemma4` architecture, and a
 > language-model-scoped LoRA regex (its vision/audio towers use custom layers PEFT can't
 > target).
@@ -145,7 +145,8 @@ indo-transaction-extraction/
 │   ├── evaluate.py    # field-level exact-match, valid-JSON, exact-match
 │   └── frontier.py    # optional frontier-API baseline (Groq / Gemini)
 ├── scripts/           # download_models / make_dataset / run_sft / run_eval / run_all_experiments
-├── app/gradio_app.py  # 3-tab demo: live extraction · model comparison · vs frontier
+├── app.py             # HuggingFace Spaces entry point
+├── app/gradio_app.py  # local development version
 ├── tests/             # schema / evaluate / synth (no GPU needed)
 ├── data/*.jsonl       # generated dataset (committed)
 └── .github/workflows/ci.yml
@@ -164,11 +165,11 @@ python scripts/run_sft.py  --model qwen2.5-3b --method dora   # fine-tune
 python scripts/run_eval.py --model qwen2.5-3b --method dora   # evaluate
 python scripts/run_all_experiments.py                          # full comparison
 
-python app/gradio_app.py            # demo
+python app.py                       # demo (HF Spaces version)
 pytest tests/ -v                    # tests
 ```
 
-Hardware: a single **RTX 3060 (12 GB)**. QLoRA keeps every run inside ~7 GB of VRAM.
+Hardware: a single **RTX 3060 (12 GB)**. Qwen2.5-3B and Phi-3.5-mini stay within ~7 GB of VRAM; Gemma 4's full multimodal checkpoint peaks at ~17 GB during training (CPU-RAM spill on 12 GB VRAM) but uses only ~6.7 GB at inference.
 
 ---
 
@@ -177,12 +178,9 @@ Hardware: a single **RTX 3060 (12 GB)**. QLoRA keeps every run inside ~7 GB of V
 - **Modern fine-tuning** — QLoRA + DoRA on consumer hardware; PEFT + TRL pipeline
 - **Rigorous evaluation** — objective field-level metrics, base-vs-FT lift, method ablation, multi-model
 - **Indonesian NLP** — a locally relevant task, not an English benchmark
-- **Engineering under real constraints** — adapting to a brand-new model (Gemma 4), Xet
+- **Engineering under real constraints** — adapting to a recently released model (Gemma 4), Xet
   downloads, a transformers 5.x migration, and a multimodal LoRA-targeting quirk
-- **Deployment** — Gradio demo, tests, CI
-
-**Relevant roles:** AI/ML engineer at GoTo, Gojek AI, Indonesian AI startups; any team
-fine-tuning small models for private, domain-specific tasks.
+- **Deployment** — Gradio demo on HuggingFace Spaces, unit tests, CI
 
 ---
 
