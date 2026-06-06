@@ -1,0 +1,30 @@
+# Trained adapters / merged models — regenerate via scripts/run_sft.py
+models/*/
+!models/.gitkeep
+
+# Large HF caches
+*.safetensors
+*.bin
+
+# MLflow
+mlruns/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Envs / secrets
+.venv/
+venv/
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Keep: data/*.jsonl are small + reproducible; commit them for the demo

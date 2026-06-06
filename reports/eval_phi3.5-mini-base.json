@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 0.38,
+  "exact_match": 0.1125,
+  "macro_field_accuracy": 0.4464,
+  "field_accuracy": {
+    "bank": 0.35,
+    "type": 0.3,
+    "amount": 0.305,
+    "counterparty": 0.4275,
+    "datetime": 0.515,
+    "balance": 0.535,
+    "ref": 0.6925
+  },
+  "latency_ms_per_example": 1187.5,
+  "tag": "phi3.5-mini-base"
+}

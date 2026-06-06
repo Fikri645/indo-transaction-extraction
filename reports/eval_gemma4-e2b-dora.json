@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 1.0,
+  "exact_match": 0.9875,
+  "macro_field_accuracy": 0.9982,
+  "field_accuracy": {
+    "bank": 1.0,
+    "type": 0.9925,
+    "amount": 1.0,
+    "counterparty": 0.9975,
+    "datetime": 1.0,
+    "balance": 1.0,
+    "ref": 0.9975
+  },
+  "latency_ms_per_example": 2614.1,
+  "tag": "gemma4-e2b-dora"
+}

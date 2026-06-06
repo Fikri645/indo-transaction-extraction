@@ -1,0 +1,145 @@
+{
+  "base_zeroshot": {
+    "gemma4-e2b-base": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.5575,
+      "macro_field_accuracy": 0.9211,
+      "field_accuracy": {
+        "bank": 0.8475,
+        "type": 0.76,
+        "amount": 0.9925,
+        "counterparty": 0.9225,
+        "datetime": 0.975,
+        "balance": 0.995,
+        "ref": 0.955
+      },
+      "latency_ms_per_example": 712.9,
+      "tag": "gemma4-e2b-base"
+    },
+    "phi3.5-mini-base": {
+      "n": 400,
+      "valid_json_rate": 0.38,
+      "exact_match": 0.1125,
+      "macro_field_accuracy": 0.4464,
+      "field_accuracy": {
+        "bank": 0.35,
+        "type": 0.3,
+        "amount": 0.305,
+        "counterparty": 0.4275,
+        "datetime": 0.515,
+        "balance": 0.535,
+        "ref": 0.6925
+      },
+      "latency_ms_per_example": 1187.5,
+      "tag": "phi3.5-mini-base"
+    },
+    "qwen2.5-3b-base": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.245,
+      "macro_field_accuracy": 0.8171,
+      "field_accuracy": {
+        "bank": 0.83,
+        "type": 0.8025,
+        "amount": 0.8075,
+        "counterparty": 0.9425,
+        "datetime": 0.5325,
+        "balance": 0.925,
+        "ref": 0.88
+      },
+      "latency_ms_per_example": 694.3,
+      "tag": "qwen2.5-3b-base"
+    }
+  },
+  "finetuned": {
+    "gemma4-e2b-dora": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.9875,
+      "macro_field_accuracy": 0.9982,
+      "field_accuracy": {
+        "bank": 1.0,
+        "type": 0.9925,
+        "amount": 1.0,
+        "counterparty": 0.9975,
+        "datetime": 1.0,
+        "balance": 1.0,
+        "ref": 0.9975
+      },
+      "latency_ms_per_example": 2614.1,
+      "tag": "gemma4-e2b-dora"
+    },
+    "phi3.5-mini-dora": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.9025,
+      "macro_field_accuracy": 0.9839,
+      "field_accuracy": {
+        "bank": 0.985,
+        "type": 0.98,
+        "amount": 0.975,
+        "counterparty": 0.985,
+        "datetime": 0.9825,
+        "balance": 0.9825,
+        "ref": 0.9975
+      },
+      "latency_ms_per_example": 1782.0,
+      "tag": "phi3.5-mini-dora"
+    },
+    "qwen2.5-3b-dora": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.975,
+      "macro_field_accuracy": 0.9964,
+      "field_accuracy": {
+        "bank": 1.0,
+        "type": 1.0,
+        "amount": 0.995,
+        "counterparty": 0.995,
+        "datetime": 0.995,
+        "balance": 1.0,
+        "ref": 0.99
+      },
+      "latency_ms_per_example": 3199.2,
+      "tag": "qwen2.5-3b-dora"
+    }
+  },
+  "ablation": {
+    "qwen2.5-3b-lora": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.9575,
+      "macro_field_accuracy": 0.9939,
+      "field_accuracy": {
+        "bank": 0.995,
+        "type": 0.9975,
+        "amount": 0.995,
+        "counterparty": 1.0,
+        "datetime": 0.9875,
+        "balance": 1.0,
+        "ref": 0.9825
+      },
+      "latency_ms_per_example": 678.9,
+      "tag": "qwen2.5-3b-lora"
+    },
+    "qwen2.5-3b-qlora": {
+      "n": 400,
+      "valid_json_rate": 1.0,
+      "exact_match": 0.9875,
+      "macro_field_accuracy": 0.9982,
+      "field_accuracy": {
+        "bank": 1.0,
+        "type": 1.0,
+        "amount": 0.9975,
+        "counterparty": 0.995,
+        "datetime": 0.9975,
+        "balance": 1.0,
+        "ref": 0.9975
+      },
+      "latency_ms_per_example": 1013.9,
+      "tag": "qwen2.5-3b-qlora"
+    }
+  },
+  "frontier": null
+}

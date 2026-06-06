@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 1.0,
+  "exact_match": 0.9575,
+  "macro_field_accuracy": 0.9939,
+  "field_accuracy": {
+    "bank": 0.995,
+    "type": 0.9975,
+    "amount": 0.995,
+    "counterparty": 1.0,
+    "datetime": 0.9875,
+    "balance": 1.0,
+    "ref": 0.9825
+  },
+  "latency_ms_per_example": 678.9,
+  "tag": "qwen2.5-3b-lora"
+}

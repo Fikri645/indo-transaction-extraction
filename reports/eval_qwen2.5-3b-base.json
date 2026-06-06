@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 1.0,
+  "exact_match": 0.245,
+  "macro_field_accuracy": 0.8171,
+  "field_accuracy": {
+    "bank": 0.83,
+    "type": 0.8025,
+    "amount": 0.8075,
+    "counterparty": 0.9425,
+    "datetime": 0.5325,
+    "balance": 0.925,
+    "ref": 0.88
+  },
+  "latency_ms_per_example": 694.3,
+  "tag": "qwen2.5-3b-base"
+}

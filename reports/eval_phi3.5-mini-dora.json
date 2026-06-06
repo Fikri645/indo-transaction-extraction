@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 1.0,
+  "exact_match": 0.9025,
+  "macro_field_accuracy": 0.9839,
+  "field_accuracy": {
+    "bank": 0.985,
+    "type": 0.98,
+    "amount": 0.975,
+    "counterparty": 0.985,
+    "datetime": 0.9825,
+    "balance": 0.9825,
+    "ref": 0.9975
+  },
+  "latency_ms_per_example": 1782.0,
+  "tag": "phi3.5-mini-dora"
+}

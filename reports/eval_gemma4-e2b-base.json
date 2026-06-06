@@ -1,0 +1,17 @@
+{
+  "n": 400,
+  "valid_json_rate": 1.0,
+  "exact_match": 0.5575,
+  "macro_field_accuracy": 0.9211,
+  "field_accuracy": {
+    "bank": 0.8475,
+    "type": 0.76,
+    "amount": 0.9925,
+    "counterparty": 0.9225,
+    "datetime": 0.975,
+    "balance": 0.995,
+    "ref": 0.955
+  },
+  "latency_ms_per_example": 712.9,
+  "tag": "gemma4-e2b-base"
+}

@@ -1,0 +1,22 @@
+# Core
+torch>=2.2
+transformers>=4.50
+datasets>=3.0
+accelerate>=1.0
+
+# PEFT / fine-tuning
+peft>=0.14
+trl>=0.13
+bitsandbytes>=0.45
+
+# Required for these models' weight downloads (Xet storage) — without it,
+# safetensors downloads hang silently on some setups.
+hf_xet>=1.0
+
+# Tracking + app
+mlflow>=2.12
+gradio>=5.0
+
+# Optional: frontier-model comparison (only needed for the API baseline)
+# groq>=0.11
+# google-generativeai>=0.8
